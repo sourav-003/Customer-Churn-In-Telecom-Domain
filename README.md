@@ -159,7 +159,7 @@ Telecom_Churn_Analysis/
 
 If you're working on customer analytics, churn modeling, or ML-driven business solutions — let's collaborate!
 
-Connect with me on [LinkedIn](https://www.linkedin.com/)  
+Connect with me on [LinkedIn][Sourav Kumar](https://www.linkedin.com/in/sourav-kumar-5814341b8) 
 Feel free to ⭐ star this repo or open an issue for discussion.
 
 ---
